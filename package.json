@@ -1,0 +1,24 @@
+{
+  "name": "growth-charter-renderer",
+  "version": "1.0.0",
+  "description": "Growth Charter Renderer for DeepThought PDGMS CRM Module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js"
+  },
+  "keywords": [
+    "deepthought",
+    "crm",
+    "growth-charter"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "marked": "^18.0.4",
+    "mongoose": "^9.6.3"
+  }
+}
