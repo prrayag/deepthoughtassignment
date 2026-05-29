@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Extract Nodes from Transcript — Part B</title>
+  <meta name="description" content="Extract CRM node values from a founder conversation transcript using Gemini AI">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="container">
+      <h1>Growth Charter Renderer</h1>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/charter.html">View Charter</a>
+        <a href="/extract.html">Extract (Part B)</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="card">
+      <h2>Extract Nodes from Transcript (Part B — Bonus)</h2>
+      <p>Paste a founder conversation transcript below. The app will send it to Gemini AI to extract CRM node values, create a new account, and generate a Growth Charter.</p>
+      <textarea id="transcript-input" placeholder="Paste the founder conversation transcript here..."></textarea>
+      <button id="extract-btn" class="btn btn-primary" onclick="extractNodes()">Extract Nodes</button>
+      <div id="extract-status"></div>
+    </div>
+
+    <!-- Extraction Results Preview -->
+    <div id="extract-results" class="card" style="display: none;">
+      <h2>Extracted Nodes</h2>
+      <p>Review the AI-extracted values below. Click "View Charter" to see the generated Growth Charter.</p>
+      <div id="nodes-preview" class="node-preview"></div>
+      <br>
+      <button id="view-extracted-btn" class="btn btn-primary" onclick="viewExtractedCharter()">View Growth Charter</button>
+    </div>
+  </div>
+
+  <script src="/js/extract.js"></script>
+</body>
+</html>
