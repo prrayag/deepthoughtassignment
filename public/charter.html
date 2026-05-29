@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Growth Charter — View</title>
+  <meta name="description" content="View the rendered Growth Charter for a CRM account">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="container">
+      <h1>Growth Charter Renderer</h1>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/charter.html">View Charter</a>
+        <a href="/extract.html">Extract (Part B)</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div id="charter-loading" class="loading">
+      <p>Loading charter...</p>
+    </div>
+    <div id="charter-error" style="display: none;"></div>
+    <div id="charter-content" style="display: none;"></div>
+  </div>
+
+  <script src="/js/charter.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Growth Charter Renderer — PDGMS CRM</title>
+  <meta name="description" content="Growth Charter Renderer for DeepThought PDGMS CRM Module">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="container">
+      <h1>Growth Charter Renderer</h1>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/charter.html">View Charter</a>
+        <a href="/extract.html">Extract (Part B)</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <!-- Seed Section -->
+    <div class="card">
+      <h2>1. Seed Database</h2>
+      <p>Load the sample company data (Sureflow Formulations) into MongoDB. This creates one account with 10 scored CRM nodes.</p>
+      <button id="seed-btn" class="btn btn-primary" onclick="seedDatabase()">Seed Database</button>
+      <div id="seed-status"></div>
+    </div>
+
+    <!-- Account Selection -->
+    <div class="card">
+      <h2>2. Select Account</h2>
+      <p>Choose a company to view their Growth Charter. The charter is generated from their CRM node data.</p>
+      <select id="account-select">
+        <option value="">-- Select an account --</option>
+      </select>
+      <button id="view-btn" class="btn btn-primary" onclick="viewCharter()" disabled>View Growth Charter</button>
+    </div>
+
+    <!-- How It Works -->
+    <div class="card">
+      <h2>How It Works</h2>
+      <p>The Growth Charter is auto-generated from CRM node data:</p>
+      <ul style="margin-left: 20px; margin-top: 10px;">
+        <li><strong>10 Nodes</strong> — each classifies a dimension of the company (KPI, revenue, systems, etc.)</li>
+        <li><strong>Render Map</strong> — converts each node's scored value (1-8) into narrative text</li>
+        <li><strong>Companion Fields</strong> — fill in specific details (founder name, revenue numbers, etc.)</li>
+        <li><strong>Template + Regex</strong> — placeholders get replaced with the right data</li>
+        <li><strong>Verbatim Quotes</strong> — the founder's own words, captured during conversations</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
