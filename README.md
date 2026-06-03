@@ -109,6 +109,8 @@ The assignment says "any framework." But the app has two pages: a form and a doc
 
 4. **PDF export** — Add a "Download as PDF" button using a library like `puppeteer` or `html-pdf`. The Growth Charter is meant to be shared with founders, and PDF is the natural format for that.
 
+5. Will be pasting the google drive link for the video walkthrough!
+
 ---
 
 ## Project Structure
